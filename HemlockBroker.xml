@@ -1,0 +1,30 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+	<!-- Row of the right-click menu: a label, and the game's own slider under it. Looks like the one of Hemlock, but it
+	     can't be the same: the game reuses these frames, and Hemlock would change its own amounts with our slider -->
+	<Frame name="HemlockBrokerSliderTemplate" virtual="true">
+		<Size x="245" y="44"/>
+		<Frames>
+			<Frame parentKey="Slider" inherits="MinimalSliderWithSteppersTemplate">
+				<Size y="22"/>
+				<Anchors>
+					<Anchor point="BOTTOMLEFT" y="2"/>
+					<Anchor point="BOTTOMRIGHT" y="2"/>
+				</Anchors>
+				<Layers>
+					<Layer level="ARTWORK">
+						<FontString parentKey="Label" inherits="GameFontHighlight" justifyH="LEFT">
+							<Anchors>
+								<Anchor point="BOTTOMLEFT" relativePoint="TOPLEFT" y="2"/>
+							</Anchors>
+						</FontString>
+					</Layer>
+				</Layers>
+			</Frame>
+		</Frames>
+	</Frame>
+
+	<!-- Empty last row of our page in the options, for its title. See HemlockBrokerTitleMixin in Options.lua -->
+	<Frame name="HemlockBrokerTitleTemplate" mixin="HemlockBrokerTitleMixin" virtual="true">
+		<Size x="280" y="1"/>
+	</Frame>
+</Ui>

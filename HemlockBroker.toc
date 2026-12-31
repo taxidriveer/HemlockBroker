@@ -1,0 +1,27 @@
+## Interface: 11509, 16001, 16002, 20506
+## Version: 1.0
+## Title: Hemlock Broker
+## Notes: Shows your poison stocks from Hemlock on Titan Panel, ElvUI and other DataBroker displays
+## Notes-frFR: Affiche vos stocks de poisons de Hemlock sur Titan Panel, ElvUI et les autres affichages DataBroker
+## Author: Grome
+## IconTexture: Interface\Icons\Trade_BrewPoison
+## Dependencies: Hemlock
+## SavedVariablesPerCharacter: HemlockBrokerDBPC
+## X-Category: Profession
+## Category: Professions
+## Category-deDE: Berufe
+## Category-frFR: Métiers
+## Category-koKR: 전문 기술
+## Category-zhCN: 专业
+## Category-zhTW: 專業技能
+
+localization.lua
+HemlockBroker.xml
+Modules\Panel.lua
+Modules\Options.lua
+Modules\Rebuff\Weapons.lua
+Modules\Rebuff\Confirm.lua
+Modules\Rebuff\Button.lua
+Modules\Rebuff\Alerts.lua
+Modules\Rebuff\Rebuff.lua
+HemlockBroker.lua
